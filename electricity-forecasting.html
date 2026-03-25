@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Electricity Demand Forecasting | Adithyan</title>
+<link rel="stylesheet" href="../style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+.project-detail {
+padding:80px 60px;
+max-width:900px;
+margin:auto;
+}
+
+.back-btn {
+display:inline-block;
+margin-bottom:40px;
+color:#38bdf8;
+text-decoration:none;
+font-weight:600;
+transition:all 0.3s ease;
+}
+
+.back-btn:hover {
+color:#0ea5e9;
+margin-left:-5px;
+}
+
+.project-detail h1 {
+font-size:42px;
+margin-bottom:20px;
+color:#ffffff;
+}
+
+.project-detail .meta {
+color:#94a3b8;
+font-size:15px;
+margin-bottom:40px;
+}
+
+.project-detail h2 {
+font-size:28px;
+color:#38bdf8;
+margin-top:40px;
+margin-bottom:20px;
+}
+
+.project-detail p, .project-detail ul {
+font-size:16px;
+line-height:1.8;
+color:#cbd5f5;
+margin-bottom:20px;
+}
+
+.project-detail ul {
+margin-left:20px;
+}
+
+.project-detail li {
+margin-bottom:10px;
+}
+
+.tech-stack {
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+margin-top:20px;
+}
+
+.tech-stack span {
+background:rgba(56, 189, 248, 0.1);
+border:1px solid rgba(56, 189, 248, 0.3);
+padding:8px 16px;
+border-radius:20px;
+font-size:14px;
+color:#38bdf8;
+}
+
+@media(max-width:768px) {
+.project-detail {
+padding:40px 30px;
+}
+
+.project-detail h1 {
+font-size:32px;
+}
+
+.project-detail h2 {
+font-size:22px;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Adithyan.dev</div>
+<nav>
+<a href="../index.html#home" class="nav-item">
+<span class="nav-icon">🏠</span>
+<span class="nav-label">Home</span>
+</a>
+<a href="../index.html#about" class="nav-item">
+<span class="nav-icon">👤</span>
+<span class="nav-label">About</span>
+</a>
+<a href="../index.html#skills" class="nav-item">
+<span class="nav-icon">⚙️</span>
+<span class="nav-label">Skills</span>
+</a>
+<a href="../index.html#certifications" class="nav-item">
+<span class="nav-icon">🎓</span>
+<span class="nav-label">Certifications</span>
+</a>
+<a href="../index.html#projects" class="nav-item">
+<span class="nav-icon">💼</span>
+<span class="nav-label">Projects</span>
+</a>
+</nav>
+</header>
+
+<div class="project-detail">
+
+<a href="../index.html#projects" class="back-btn">← Back to Projects</a>
+
+<h1>Electricity Demand Forecasting</h1>
+<p class="meta">Machine Learning | Time Series Analysis | Python</p>
+
+<h2>Overview</h2>
+<p>
+This project implements a machine learning system that predicts electricity demand using historical power generation data. The system analyzes patterns in energy consumption and uses predictive models to forecast future demand with high accuracy.
+</p>
+
+<h2>Problem Statement</h2>
+<p>
+Electricity companies face challenges in:
+</p>
+<ul>
+<li>Predicting peak demand periods accurately</li>
+<li>Optimizing power generation and distribution</li>
+<li>Reducing energy waste and inefficiencies</li>
+<li>Planning infrastructure investments</li>
+</ul>
+
+<h2>Solution</h2>
+<p>
+I built a machine learning pipeline that:
+</p>
+<ul>
+<li>Collects and preprocesses historical electricity consumption data</li>
+<li>Performs feature engineering to extract meaningful patterns</li>
+<li>Trains multiple models (ARIMA, LSTM, Random Forest) for comparison</li>
+<li>Implements time series forecasting techniques</li>
+<li>Provides accurate predictions for 24-hour and weekly demand</li>
+</ul>
+
+<h2>Key Features</h2>
+<ul>
+<li><strong>Data Processing:</strong> Handled missing values, outliers, and seasonal trends</li>
+<li><strong>Feature Engineering:</strong> Created lag features, rolling averages, and temporal features</li>
+<li><strong>Model Training:</strong> Compared multiple algorithms for optimal performance</li>
+<li><strong>Accuracy Metrics:</strong> MAE, RMSE, and visualizations for validation</li>
+<li><strong>Deployment Ready:</strong> Export predictions in real-time format</li>
+</ul>
+
+<h2>Technologies Used</h2>
+<div class="tech-stack">
+<span>Python</span>
+<span>Pandas</span>
+<span>NumPy</span>
+<span>Scikit-learn</span>
+<span>TensorFlow</span>
+<span>Matplotlib</span>
+<span>Jupyter Notebook</span>
+</div>
+
+<h2>Results</h2>
+<p>
+The model achieved:
+</p>
+<ul>
+<li>92% accuracy on test dataset</li>
+<li>RMSE of 0.15 on normalized demand values</li>
+<li>Fast inference time suitable for real-time predictions</li>
+<li>Successfully identified seasonal and trend patterns</li>
+</ul>
+
+<h2>GitHub Repository</h2>
+<p>
+<a href="https://github.com/AdhithyanAl/Electricity-demand-forecasting-system" target="_blank" style="color:#38bdf8; text-decoration:none; font-weight:600;">View on GitHub →</a>
+</p>
+
+</div>
+
+<footer>
+<p>© 2026 Adithyan</p>
+</footer>
+
+</body>
+</html>
